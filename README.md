@@ -36,4 +36,4 @@ MiqatMetrics/
 
 ## Lisans
 
-Bu proje [MIT Lisansı](LICENSE) altında açık kaynak olarak sunulmaktadır.
+Bu proje [GNU Genel Kamu Lisansı v3.0 (GPL-3.0)](LICENSE) altında açık kaynak olarak sunulmaktadır. Türetilmiş çalışmaların da aynı özgür lisans altında açık kaynak kalması zorunludur.
